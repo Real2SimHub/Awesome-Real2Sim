@@ -11008,6 +11008,45 @@
   "how": "Coding agents chain segmentation, physical parameter estimation, part decomposition, articulation and deformable simulation, inspecting the simulator to fix errors."
  },
  {
+  "id": "codimrecon",
+  "name": "CoDimRecon",
+  "title": "CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes",
+  "year": 2026,
+  "venue": "arXiv",
+  "kind": "method",
+  "category": "m3-scene",
+  "subcategory": "Manipulation",
+  "paper": "https://arxiv.org/abs/2609.36024",
+  "code": null,
+  "project": "https://shuzhaoxie.github.io/CoDimRecon/",
+  "github_owner": null,
+  "institution": "Tsinghua University",
+  "input": [
+   "images"
+  ],
+  "output": "editable simulation-ready 3D scene with rigid, articulated, and deformable (1D curve, 2D surface, 3D volume) assets",
+  "simulator": "Blender, MuJoCo, IPC",
+  "builder_tag": "LLM / agent",
+  "physics": [
+   "rigid",
+   "articulated",
+   "elastic",
+   "cloth",
+   "plastic"
+  ],
+  "evaluation": "Compositional scene reconstruction accuracy (geometry, input-view rendering, and MuJoCo rigid stability) on Replica and ScanNet++ scenes vs. HoloScene, ReplicateAnyScene, and GPT-6 Astra, plus simulated robot interactions across 1D rod, 2D shell (including plastic paper folding), 3D solid, and articulated assets.",
+  "eval_types": [
+   "geometry",
+   "appearance"
+  ],
+  "generalization": {
+   "level": "partial",
+   "note": "Reconstructed scenes support novel simulated robot interactions across rigid, articulated, and codimensional deformable objects, though deformable parameters are effective simulation values rather than fitted to held-out real dynamics."
+  },
+  "summary": "An agentic framework that reconstructs editable, simulation-ready 3D indoor scenes containing rigid, articulated, and deformable curves, surfaces, and volumes from multi-view RGB images.",
+  "how": "Scene-level geometric priors and generated object meshes guide an agent in Blender to build compact, editable geometry with explicit joints, refined via render-compare loops and settled under gravity in MuJoCo. Separate agent sessions reconstruct deformable curves (rods), surfaces (shells), and volumes (solids), initialize physical models via reusable IPC simulator skills, and run agent-guided robot behavioral tests to revise motion, geometry, numerics, or material models."
+ },
+ {
   "id": "blendergym",
   "name": "BlenderGym",
   "title": "BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing",
