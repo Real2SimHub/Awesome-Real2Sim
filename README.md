@@ -23,7 +23,7 @@
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.34849-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.34849)
-![methods](https://img.shields.io/badge/methods-163-4f46e5?logo=bookstack&logoColor=white)
+![methods](https://img.shields.io/badge/methods-164-4f46e5?logo=bookstack&logoColor=white)
 ![benchmarks](https://img.shields.io/badge/benchmarks-54-ea580c?logo=speedtest&logoColor=white)
 ![datasets](https://img.shields.io/badge/datasets-25-0891b2?logo=databricks&logoColor=white)
 ![surveys](https://img.shields.io/badge/surveys-25-475569?logo=readthedocs&logoColor=white)
@@ -49,7 +49,7 @@
 **Real2Sim** turns observations of the real world — videos, images, scans, interaction — into
 something that can be **run**: a physical twin with fitted parameters, a simulation-ready asset,
 a whole simulated scene, a simulation program, or a learned simulator. This list collects
-290 works and sorts every one of them by **what it delivers**, so that each work has
+291 works and sorts every one of them by **what it delivers**, so that each work has
 exactly one place, and tags it with **how it is built**, the physics it covers and how it is evaluated.
 
 ## 🛣️ Roadmap
@@ -119,7 +119,7 @@ your work, please cite it:
   - [Physical Twins · Identified Parameters](#physical-twins--identified-parameters) <sub>43</sub>
   - [Physical Twins · Assigned Parameters](#physical-twins--assigned-parameters) <sub>23</sub>
   - [Simulation-Ready Assets](#simulation-ready-assets) <sub>21</sub>
-  - [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) <sub>46</sub>
+  - [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) <sub>47</sub>
   - [Executable Simulation Programs](#executable-simulation-programs) <sub>15</sub>
   - [Learned Simulators](#learned-simulators) <sub>15</sub>
 - [📊 Benchmarks](#-benchmarks)
@@ -155,7 +155,7 @@ is a tag, not a category.
 | [Physical Twins · Identified Parameters](#physical-twins--identified-parameters) | a 3D representation coupled to a known physics model, with parameters fitted to the object's own observed motion | 43 |
 | [Physical Twins · Assigned Parameters](#physical-twins--assigned-parameters) | the same kind of physical twin, with parameters taken from a generative prior, a language model or a person rather than fitted to observed motion | 23 |
 | [Simulation-Ready Assets](#simulation-ready-assets) | a single object in a standard simulator format (URDF, MJCF, USD, SDF) with joints, limits, collision shapes and inertia | 21 |
-| [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) | a whole environment (objects, layout, often a robot and a renderer) that runs inside a simulator | 46 |
+| [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) | a whole environment (objects, layout, often a robot and a renderer) that runs inside a simulator | 47 |
 | [Executable Simulation Programs](#executable-simulation-programs) | a program whose own structure was synthesised and which, when run, produces the simulation | 15 |
 | [Learned Simulators](#learned-simulators) | a trained network whose weights hold the dynamics | 15 |
 | [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) | a simulation that is executed or compared: a program, a scene file, a 4D world, or equations with parameters | 15 |
@@ -199,10 +199,10 @@ The physics engines and solvers the works in this list build on, with how many w
 | Simulator | Used by | What it simulates |
 |---|:-:|---|
 | [**Material Point Method (MPM)**](https://github.com/taichi-dev/taichi) | 27 | continuum solids, fluids and granular matter; often written in Taichi or Warp |
-| [**MuJoCo**](https://github.com/google-deepmind/mujoco) | 12 | rigid and articulated bodies, robots |
+| [**MuJoCo**](https://github.com/google-deepmind/mujoco) | 13 | rigid and articulated bodies, robots |
 | [**NVIDIA Isaac Sim / Isaac Lab**](https://github.com/isaac-sim/IsaacLab) | 12 | GPU robot simulation with photoreal rendering |
 | [**PyBullet**](https://github.com/bulletphysics/bullet3) | 7 | rigid and articulated bodies |
-| [**Blender**](https://www.blender.org) | 6 | scenes, rendering and its physics engines |
+| [**Blender**](https://www.blender.org) | 7 | scenes, rendering and its physics engines |
 | [**SAPIEN / ManiSkill**](https://github.com/haosulab/ManiSkill) | 4 | articulated objects and manipulation |
 | [**NVIDIA Warp**](https://github.com/NVIDIA/warp) | 1 | differentiable GPU simulation in Python |
 | [**Drake**](https://github.com/RobotLocomotion/drake) | 1 | model-based robotics, contact |
@@ -452,6 +452,7 @@ The physics engines and solvers the works in this list build on, with how many w
 <table>
 <thead><tr><th width="34%">Work</th><th width="50%">Input → Output</th><th width="16%">Links</th></tr></thead>
 <tbody>
+<tr><td><a href="https://shuzhaoxie.github.io/CoDimRecon/"><b>CoDimRecon</b></a><br><sub>arXiv 2026 · Tsinghua University</sub></td><td>images → editable simulation-ready 3D scene with rigid, articulated, and deformable (1D curve, 2D surface, 3D volume) assets</td><td align="center"><a href="https://arxiv.org/abs/2609.36024"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://shuzhaoxie.github.io/CoDimRecon/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://arxiv.org/abs/2601.18629"><b>ExoGS</b></a><br><sub>arXiv 2026 · Shanghai Jiao Tong University</sub></td><td>multi-view video, interaction → Gaussian-splat simulator scene — editable 4D robot/object/scene assets</td><td align="center"><a href="https://arxiv.org/abs/2601.18629"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/zaixiabalala/ExoGS"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a></td></tr>
 <tr><td><a href="https://computationalrobotics.seas.harvard.edu/SceneAgent/"><b>SceneAgent</b></a><br><sub>CoRL 2026 (LBR) · Harvard University</sub></td><td>3D scan, multi-view video → interactive simulation environment with articulated and deformable objects</td><td align="center"><a href="https://arxiv.org/abs/2610.34745"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://computationalrobotics.seas.harvard.edu/SceneAgent/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://air-discoverse.github.io"><b>DISCOVERSE</b></a><br><sub>IROS 2025 · Tsinghua University</sub></td><td>multi-view video, images, 3D scan → Gaussian-splat simulator scene</td><td align="center"><a href="https://arxiv.org/abs/2507.21981"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/TATP-233/DISCOVERSE"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://air-discoverse.github.io"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
@@ -520,6 +521,7 @@ The physics engines and solvers the works in this list build on, with how many w
 <details>
 <summary><b>How each work does it</b></summary>
 
+- **CoDimRecon** — Scene-level geometric priors and generated object meshes guide an agent in Blender to build compact, editable geometry with explicit joints, refined via render-compare loops and settled under gravity in MuJoCo. Separate agent sessions reconstruct deformable curves (rods), surfaces (shells), and volumes (solids), initialize physical models via reusable IPC simulator skills, and run agent-guided robot behavioral tests to revise motion, geometry, numerics, or material models.
 - **ExoGS** — The AirExo-3 exoskeleton logs robot-consistent trajectories with synced RGB; robot, objects and scene become 3DGS assets that are replayed and edited, with a Mask Adapter for policy robustness.
 - **Instant NuRec** — A single forward pass predicts static and dynamic 3DGS layers, a sky cubemap and per-camera ISP corrections, with non-pinhole cameras via 3DGUT, plugging into NuRec and AlpaSim.
 - **RECAST** — An image-to-3D prior (TRELLIS) adapted on the 20K-vehicle RECAR dataset generates each actor, which is registered into a Street Gaussians scene for closed-loop rendering.
