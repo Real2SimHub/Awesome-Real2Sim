@@ -11188,5 +11188,44 @@
   },
   "summary": "A benchmark for agents that reconstruct film, real and game videos as editable, animated 3D scenes.",
   "how": "Agents use tools to build, animate, render and refine scenes under Proxy, Simplified and Detailed representation settings."
+ },
+ {
+  "id": "rift",
+  "name": "RIFT",
+  "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+  "year": 2026,
+  "venue": "arXiv",
+  "kind": "benchmark",
+  "category": "b1-executable",
+  "paper": "https://arxiv.org/abs/2611.41314",
+  "code": "https://github.com/JunhaoWu7/RIFT",
+  "project": "https://rift-team.github.io/",
+  "github_owner": "JunhaoWu7",
+  "institution": "Tsinghua University",
+  "input": [
+   "single RGB image"
+  ],
+  "target_output": "interactive indoor scene and executable build code for MuJoCo, Isaac Sim, or SAPIEN",
+  "physics": [
+   "rigid",
+   "articulated"
+  ],
+  "real_or_synthetic": "real",
+  "scale": "100 tasks across 10 indoor categories from 88 laser-scanned rooms",
+  "evaluation": "Hidden-reference scoring of both submitted scenes and clean offline code rebuilds measures appearance, structure, interaction, physical validity, completeness, and simulated Franka manipulation.",
+  "eval_types": [
+   "appearance",
+   "geometry",
+   "code executability",
+   "downstream policy"
+  ],
+  "generalization": {
+   "level": "partial",
+   "note": "The main benchmark scores reconstruction and robot interaction in the observed scene; separate experiments evaluate policies trained in reconstructed scenes on a real dual-arm Franka platform."
+  },
+  "data_public": true,
+  "license": "Apache-2.0 (code); source-specific data terms, with ScanNet++ inputs generated locally from authorized source data",
+  "summary": "Tests whether coding agents can turn a single real photograph into an interactive, reproducible simulation scene.",
+  "how": "Agents iterate on scene-building code in isolated containers; the evaluator freezes the submission, rebuilds it offline, and checks both versions against hidden references and robot-interaction tests."
  }
 ]
