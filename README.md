@@ -24,7 +24,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.34849-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.34849)
 ![methods](https://img.shields.io/badge/methods-164-4f46e5?logo=bookstack&logoColor=white)
-![benchmarks](https://img.shields.io/badge/benchmarks-54-ea580c?logo=speedtest&logoColor=white)
+![benchmarks](https://img.shields.io/badge/benchmarks-55-ea580c?logo=speedtest&logoColor=white)
 ![datasets](https://img.shields.io/badge/datasets-25-0891b2?logo=databricks&logoColor=white)
 ![surveys](https://img.shields.io/badge/surveys-25-475569?logo=readthedocs&logoColor=white)
 ![updated](https://img.shields.io/badge/updated-2026--11--22-1f2328?logo=github&logoColor=white)
@@ -49,7 +49,7 @@
 **Real2Sim** turns observations of the real world — videos, images, scans, interaction — into
 something that can be **run**: a physical twin with fitted parameters, a simulation-ready asset,
 a whole simulated scene, a simulation program, or a learned simulator. This list collects
-291 works and sorts every one of them by **what it delivers**, so that each work has
+292 works and sorts every one of them by **what it delivers**, so that each work has
 exactly one place, and tags it with **how it is built**, the physics it covers and how it is evaluated.
 
 ## 🛣️ Roadmap
@@ -123,7 +123,7 @@ your work, please cite it:
   - [Executable Simulation Programs](#executable-simulation-programs) <sub>15</sub>
   - [Learned Simulators](#learned-simulators) <sub>15</sub>
 - [📊 Benchmarks](#-benchmarks)
-  - [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) <sub>15</sub>
+  - [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) <sub>16</sub>
   - [Predict or Answer](#predict-or-answer) <sub>13</sub>
   - [Generate the Future](#generate-the-future) <sub>16</sub>
   - [Does the Simulator Match Reality?](#does-the-simulator-match-reality) <sub>10</sub>
@@ -158,7 +158,7 @@ is a tag, not a category.
 | [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) | a whole environment (objects, layout, often a robot and a renderer) that runs inside a simulator | 47 |
 | [Executable Simulation Programs](#executable-simulation-programs) | a program whose own structure was synthesised and which, when run, produces the simulation | 15 |
 | [Learned Simulators](#learned-simulators) | a trained network whose weights hold the dynamics | 15 |
-| [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) | a simulation that is executed or compared: a program, a scene file, a 4D world, or equations with parameters | 15 |
+| [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) | a simulation that is executed or compared: a program, a scene file, a 4D world, or equations with parameters | 16 |
 | [Predict or Answer](#predict-or-answer) | answers, labels or outcome predictions, with no generated frames | 13 |
 | [Generate the Future](#generate-the-future) | generated video frames, from video generators or world models | 16 |
 | [Does the Simulator Match Reality?](#does-the-simulator-match-reality) | nothing from a model: the simulator or simulated environment itself is what is tested | 10 |
@@ -699,6 +699,7 @@ The physics engines and solvers the works in this list build on, with how many w
 <tr><td><a href="https://arxiv.org/abs/2604.23580"><b>PhysCodeBench</b></a><br><sub>arXiv 2026 · Nanjing University</sub></td><td>text → executable Genesis simulation code</td><td align="center"><a href="https://arxiv.org/abs/2604.23580"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a></td></tr>
 <tr><td><a href="https://arxiv.org/abs/2610.17288"><b>PhysCodeGym</b></a><br><sub>arXiv 2026 · Shanghai Jiao Tong University</sub></td><td>monocular video → Blender Python program that re-simulates the observed physical process</td><td align="center"><a href="https://arxiv.org/abs/2610.17288"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/ShaoShuai0605/PhysCodeGym"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a></td></tr>
 <tr><td><a href="https://sourajakundu.github.io/PhySimCode/"><b>PhySimCode</b></a><br><sub>arXiv 2026 · Carnegie Mellon University</sub></td><td>monocular video → runnable Python simulation (SciPy or PyBullet) that reproduces the video</td><td align="center"><a href="https://arxiv.org/abs/2610.15722"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/SourajaKundu/PhySimCode"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://sourajakundu.github.io/PhySimCode/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
+<tr><td><a href="https://rift-team.github.io/"><b>RIFT</b></a><br><sub>arXiv 2026 · Tsinghua University</sub></td><td>single RGB image → interactive indoor scene and executable build code for MuJoCo, Isaac Sim, or SAPIEN</td><td align="center"><a href="https://arxiv.org/abs/2611.41314"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/JunhaoWu7/RIFT"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://rift-team.github.io/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://arxiv.org/abs/2607.22393"><b>SceneActBench</b></a><br><sub>arXiv 2026 · Tencent</sub></td><td>images, monocular video → final 3D scene state produced by acting in a headless Blender environment</td><td align="center"><a href="https://arxiv.org/abs/2607.22393"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/Feinaldo2/SceneActBench"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a></td></tr>
 <tr><td><a href="https://yanan-wang-cs.github.io/SimuScene"><b>SimuScene</b></a><br><sub>arXiv 2026 · MBZUAI</sub></td><td>text → Python code that renders a physics animation video</td><td align="center"><a href="https://arxiv.org/abs/2602.10840"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/Yanan-Wang-cs/SimuScene"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://yanan-wang-cs.github.io/SimuScene"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://aetherlabsai.github.io/Video2World"><b>Video2World</b></a><br><sub>arXiv 2026 · Aether AI</sub></td><td>monocular video → simulated environment plus robot behaviour package that is replayed in simulation</td><td align="center"><a href="https://arxiv.org/abs/2610.04432"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/AetherLabsAI/Video2World"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://aetherlabsai.github.io/Video2World"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
@@ -720,6 +721,7 @@ The physics engines and solvers the works in this list build on, with how many w
 - **PhysCodeBench** — Expert reference implementations in Genesis; PhysCodeEval inspects simulator state rather than rendered pixels.
 - **PhysCodeGym** — Reference clips from Physics-IQ, Pexels, IRIS and other sources are standardized; agents iterate with simulation feedback, then six metrics and rubric checks score the result.
 - **PhySimCode** — Procedurally generated SciPy 2D and PyBullet 3D scenes across 9 domains; ten MLLMs evaluated; best system recovers 7.7% of parameters within ±20%.
+- **RIFT** — Agents iterate on scene-building code in isolated containers; the evaluator freezes the submission, rebuilds it offline, and checks both versions against hidden references and robot-interaction tests.
 - **SceneActBench** — All tasks run through one fixed agent loop with a shared tool interface; outputs are measured geometrically against ground truth.
 - **SimuScene** — Text prompts across mechanics, optics, fluids and more; videos rendered from generated code are verified by a VLM, which also serves as an RL reward.
 - **Video2World** — Treats video-to-simulation as software engineering with execution feedback; nine coding-agent systems compared against human-assisted reconstruction.
