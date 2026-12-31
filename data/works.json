@@ -11227,5 +11227,41 @@
   "license": "Apache-2.0 (code); source-specific data terms, with ScanNet++ inputs generated locally from authorized source data",
   "summary": "Tests whether coding agents can turn a single real photograph into an interactive, reproducible simulation scene.",
   "how": "Agents iterate on scene-building code in isolated containers; the evaluator freezes the submission, rebuilds it offline, and checks both versions against hidden references and robot-interaction tests."
+ },
+ {
+  "id": "worldcomposer",
+  "name": "WorldComposer",
+  "title": "WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation",
+  "year": 2026,
+  "venue": "NeurIPS 2026",
+  "kind": "method",
+  "category": "m3-scene",
+  "subcategory": "Manipulation",
+  "paper": "https://arxiv.org/abs/2604.15805",
+  "code": "https://github.com/jaber628/WorldComposer",
+  "project": "https://stubborn111.github.io/WorldComposer/",
+  "github_owner": "jaber628",
+  "institution": "Peking University",
+  "input": [
+   "single panorama"
+  ],
+  "output": "interactive USD scenes and Digital Cousins with scene and object variations",
+  "simulator": "Isaac Sim / Isaac Lab",
+  "builder_tag": "Generative prior",
+  "physics": [
+   "rigid",
+   "articulated",
+   "cloth"
+  ],
+  "evaluation": "The authors report a Pearson correlation of 0.91 between simulated and real success rates averaged over three manipulation tasks across four policies and multiple generalization settings.",
+  "eval_types": [
+   "downstream policy"
+  ],
+  "generalization": {
+   "level": "yes",
+   "note": "Real robot tests measure policy success with unseen scenes and objects as the amount of Digital Cousin training data increases."
+  },
+  "summary": "Uses generative Real2Sim to turn a real panorama into an interactive scene and creates Digital Cousins by varying the scene and objects for robot learning and evaluation.",
+  "how": "A generative 3D model produces a Gaussian scene and a textured mesh. The pipeline aligns them, levels the work surface and places interactive assets, then varies scene geometry and object instances while preserving the task."
  }
 ]

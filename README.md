@@ -23,7 +23,7 @@
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.34849-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.34849)
-![methods](https://img.shields.io/badge/methods-164-4f46e5?logo=bookstack&logoColor=white)
+![methods](https://img.shields.io/badge/methods-165-4f46e5?logo=bookstack&logoColor=white)
 ![benchmarks](https://img.shields.io/badge/benchmarks-55-ea580c?logo=speedtest&logoColor=white)
 ![datasets](https://img.shields.io/badge/datasets-25-0891b2?logo=databricks&logoColor=white)
 ![surveys](https://img.shields.io/badge/surveys-25-475569?logo=readthedocs&logoColor=white)
@@ -49,7 +49,7 @@
 **Real2Sim** turns observations of the real world — videos, images, scans, interaction — into
 something that can be **run**: a physical twin with fitted parameters, a simulation-ready asset,
 a whole simulated scene, a simulation program, or a learned simulator. This list collects
-292 works and sorts every one of them by **what it delivers**, so that each work has
+293 works and sorts every one of them by **what it delivers**, so that each work has
 exactly one place, and tags it with **how it is built**, the physics it covers and how it is evaluated.
 
 ## 🛣️ Roadmap
@@ -119,7 +119,7 @@ your work, please cite it:
   - [Physical Twins · Identified Parameters](#physical-twins--identified-parameters) <sub>43</sub>
   - [Physical Twins · Assigned Parameters](#physical-twins--assigned-parameters) <sub>23</sub>
   - [Simulation-Ready Assets](#simulation-ready-assets) <sub>21</sub>
-  - [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) <sub>47</sub>
+  - [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) <sub>48</sub>
   - [Executable Simulation Programs](#executable-simulation-programs) <sub>15</sub>
   - [Learned Simulators](#learned-simulators) <sub>15</sub>
 - [📊 Benchmarks](#-benchmarks)
@@ -155,7 +155,7 @@ is a tag, not a category.
 | [Physical Twins · Identified Parameters](#physical-twins--identified-parameters) | a 3D representation coupled to a known physics model, with parameters fitted to the object's own observed motion | 43 |
 | [Physical Twins · Assigned Parameters](#physical-twins--assigned-parameters) | the same kind of physical twin, with parameters taken from a generative prior, a language model or a person rather than fitted to observed motion | 23 |
 | [Simulation-Ready Assets](#simulation-ready-assets) | a single object in a standard simulator format (URDF, MJCF, USD, SDF) with joints, limits, collision shapes and inertia | 21 |
-| [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) | a whole environment (objects, layout, often a robot and a renderer) that runs inside a simulator | 47 |
+| [Scene-Level Simulations & Digital Twins](#scene-level-simulations--digital-twins) | a whole environment (objects, layout, often a robot and a renderer) that runs inside a simulator | 48 |
 | [Executable Simulation Programs](#executable-simulation-programs) | a program whose own structure was synthesised and which, when run, produces the simulation | 15 |
 | [Learned Simulators](#learned-simulators) | a trained network whose weights hold the dynamics | 15 |
 | [Deliver a Runnable Simulation](#deliver-a-runnable-simulation) | a simulation that is executed or compared: a program, a scene file, a 4D world, or equations with parameters | 16 |
@@ -200,7 +200,7 @@ The physics engines and solvers the works in this list build on, with how many w
 |---|:-:|---|
 | [**Material Point Method (MPM)**](https://github.com/taichi-dev/taichi) | 27 | continuum solids, fluids and granular matter; often written in Taichi or Warp |
 | [**MuJoCo**](https://github.com/google-deepmind/mujoco) | 13 | rigid and articulated bodies, robots |
-| [**NVIDIA Isaac Sim / Isaac Lab**](https://github.com/isaac-sim/IsaacLab) | 12 | GPU robot simulation with photoreal rendering |
+| [**NVIDIA Isaac Sim / Isaac Lab**](https://github.com/isaac-sim/IsaacLab) | 13 | GPU robot simulation with photoreal rendering |
 | [**PyBullet**](https://github.com/bulletphysics/bullet3) | 7 | rigid and articulated bodies |
 | [**Blender**](https://www.blender.org) | 7 | scenes, rendering and its physics engines |
 | [**SAPIEN / ManiSkill**](https://github.com/haosulab/ManiSkill) | 4 | articulated objects and manipulation |
@@ -455,6 +455,7 @@ The physics engines and solvers the works in this list build on, with how many w
 <tr><td><a href="https://shuzhaoxie.github.io/CoDimRecon/"><b>CoDimRecon</b></a><br><sub>arXiv 2026 · Tsinghua University</sub></td><td>images → editable simulation-ready 3D scene with rigid, articulated, and deformable (1D curve, 2D surface, 3D volume) assets</td><td align="center"><a href="https://arxiv.org/abs/2609.36024"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://shuzhaoxie.github.io/CoDimRecon/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://arxiv.org/abs/2601.18629"><b>ExoGS</b></a><br><sub>arXiv 2026 · Shanghai Jiao Tong University</sub></td><td>multi-view video, interaction → Gaussian-splat simulator scene — editable 4D robot/object/scene assets</td><td align="center"><a href="https://arxiv.org/abs/2601.18629"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/zaixiabalala/ExoGS"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a></td></tr>
 <tr><td><a href="https://computationalrobotics.seas.harvard.edu/SceneAgent/"><b>SceneAgent</b></a><br><sub>CoRL 2026 (LBR) · Harvard University</sub></td><td>3D scan, multi-view video → interactive simulation environment with articulated and deformable objects</td><td align="center"><a href="https://arxiv.org/abs/2610.34745"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://computationalrobotics.seas.harvard.edu/SceneAgent/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
+<tr><td><a href="https://stubborn111.github.io/WorldComposer/"><b>WorldComposer</b></a><br><sub>NeurIPS 2026 · Peking University</sub></td><td>single panorama → interactive USD scenes and Digital Cousins with scene and object variations</td><td align="center"><a href="https://arxiv.org/abs/2604.15805"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/jaber628/WorldComposer"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://stubborn111.github.io/WorldComposer/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://air-discoverse.github.io"><b>DISCOVERSE</b></a><br><sub>IROS 2025 · Tsinghua University</sub></td><td>multi-view video, images, 3D scan → Gaussian-splat simulator scene</td><td align="center"><a href="https://arxiv.org/abs/2507.21981"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/TATP-233/DISCOVERSE"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://air-discoverse.github.io"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://xiahongchi.github.io/DRAWER/"><b>DRAWER</b></a><br><sub>CVPR 2025 · UIUC</sub></td><td>monocular video → simulation-ready scene — interactable articulated room</td><td align="center"><a href="https://arxiv.org/abs/2504.15278"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/xiahongchi/DRAWER"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://xiahongchi.github.io/DRAWER/"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
 <tr><td><a href="https://dreamtomanipulate.github.io"><b>DreMa</b></a><br><sub>ICLR 2025 · University of Padua</sub></td><td>multi-view video, images → Gaussian-splat simulator scene — object-centric compositional world model</td><td align="center"><a href="https://arxiv.org/abs/2412.14957"><img src="https://img.shields.io/badge/-paper-b31b1b?logo=arxiv&logoColor=white" height="30" alt="paper"></a><br><a href="https://github.com/leobarcellona/drema_code"><img src="https://img.shields.io/badge/-code-181717?logo=github&logoColor=white" height="30" alt="code"></a><br><a href="https://dreamtomanipulate.github.io"><img src="https://img.shields.io/badge/-page-4f46e5?logo=googlechrome&logoColor=white" height="30" alt="page"></a></td></tr>
@@ -528,6 +529,7 @@ The physics engines and solvers the works in this list build on, with how many w
 - **S3Gaussian** — Scenes are 3D Gaussians plus a spatial-temporal field network modelling 4D deformation; static/dynamic decomposition emerges from reconstruction losses alone.
 - **SceneAgent** — Coding agents chain segmentation, physical parameter estimation, part decomposition, articulation and deformable simulation, inspecting the simulator to fix errors.
 - **World Engine** — Failure scenarios are reconstructed with 3D Gaussian Splatting; a generative behaviour world model creates adversarial actor variations used for reinforcement post-training.
+- **WorldComposer** — A generative 3D model produces a Gaussian scene and a textured mesh. The pipeline aligns them, levels the work surface and places interactive assets, then varies scene geometry and object instances while preserving the task.
 - **DISCOVERSE** — Real captures, generated content and existing assets are converted to 3DGS, mesh and MJCF; Gaussian rendering is coupled to MuJoCo physics with ROS2 interfaces and parallel simulation.
 - **DRAWER** — A dual Gaussian/SDF scene representation is paired with an articulation module that detects openable parts, infers hinges and joint types, and completes interiors for simulation.
 - **DreMa** — Segments the scene into object-wise Gaussians with meshes, places them in PyBullet, and applies equivariant transformations to demos, verifying them by simulated rollout.
